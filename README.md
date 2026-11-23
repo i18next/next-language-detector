@@ -1,3 +1,8 @@
+> [!NOTE]
+> **Finished, not developed further.** This package keeps working as it is, without new features.
+> For i18next with Next.js, see [www.i18next.com/next](https://www.i18next.com/next).
+> Security issues are still fixed.
+
 # Introduction
 
 [![Actions](https://github.com/i18next/next-language-detector/workflows/node/badge.svg)](https://github.com/i18next/next-language-detector/actions?query=workflow%3Anode)
