@@ -20,8 +20,6 @@ You may have arrived here from the [Next.js](https://github.com/zeit/next.js) re
 - **Next.js**, please visit the [website](https://nextjs.org/)
 - **locize** in combination with Next.js, please visit the [main README](https://github.com/locize/next-i18next-locize)
 
-**A step by step guide can be found in [this tutorial](https://www.locize.com/blog/next-i18n-static?utm_source=next_language_detector_client_loading_readme&utm_medium=github&utm_campaign=examples_client_loading_readme) and in [this blog post](https://www.locize.com/blog/next-i18next?utm_source=next_language_detector_client_loading_readme&utm_medium=github&utm_campaign=examples_client_loading_readme).**
-
 
 ## Verify yourself
 
